@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #E5E5E5;
+}
+
+/* MAIN CONTAINER */
+.box {
+  max-width: 700px;
+  width: 95%;
+  display: flex;
+  background-color: #fff;
+}
+
+/* LEFT CONTENT */
+.content {
+  padding: 30px;
+  flex: 1;
+}
+
+.content h3 {
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 6px;
+}
+
+.content span {
+  font-size: 12px;
+  font-weight: 400;
+  color: #555;
+}
+
+/* INPUTS */
+.content .input {
+  width: 100%;
+  max-width: 310px;
+  height: 30px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  padding: 6px 8px;
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+/* PASSWORD ROW */
+.content .password {
+  max-width: 310px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  margin: 6px 0 4px;
+}
+
+/* PASSWORD RULES */
+.li ul {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px 10px;
+  margin-left: 12px;
+}
+
+.li ul li {
+  font-size: 10px;
+  color: #777;
+}
+
+/* CHECKBOX */
+.check {
+  margin-top: 10px;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.check span {
+  font-size: 11px;
+  font-weight: 400;
+}
+
+.check input[type="checkbox"] {
+  transform: scale(1.1);
+}
+
+/* TERMS */
+.term {
+  margin-top: 16px;
+}
+
+.term span {
+  font-size: 10px;
+}
+
+/* BUTTON */
+.button {
+  margin-top: 18px;
+}
+
+.button button {
+  padding: 10px 18px;
+  border-radius: 50px;
+  border: none;
+  font-size: 12px;
+  color: #fff;
+  background: #bfbfbf;
+  cursor: pointer;
+}
+
+/* IMAGE */
+.img {
+  width: 300px;
+}
+
+.img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .box {
+    flex-direction: column;
+  }
+
+  .img {
+    display: none;
+  }
+
+  .content .input,
+  .content .password,
+  .li ul {
+    max-width: 100%;
+  }
+
+  .li ul {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
